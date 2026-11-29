@@ -38,9 +38,10 @@ connect-container() {
 
 docker-container-selection() {
     set-title 'pending authorization...'
-    sudo -v
 
     while true; do
+        sudo -v
+
         set-title 'docker container selection'
         { read -r key; read -r sel; } < <(
             sudo docker ps --format "$(tput setaf 1 bold){{.Names}}:$(tput sgr0) {{.Image}} (created {{.RunningFor}})" |

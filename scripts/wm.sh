@@ -24,12 +24,6 @@ mv SymbolsNerdFontMono-Regular.ttf ~/.fonts/
 fc-cache -vf ~/.fonts
 
 
-# rofi-tdk
-sudo wget \
-    https://github.com/metwse/rofi-tdk.sh/releases/latest/download/rofi-tdk.tar.gz \
-    -O /var/rofi-tdk.tar.gz
-
-
 # greenclip
 sudo wget https://github.com/erebe/greenclip/releases/download/$GREENCLIP_VERSION/greenclip \
     -O /usr/local/bin/greenclip
